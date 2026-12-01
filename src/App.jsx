@@ -1,0 +1,18 @@
+// 입력창과 state 연결: 타이핑한 글자가 state에 들어가게 해요.
+// 확인 방법: console.log로 찍어봤을 때 글자가 찍히면 성공이에요.
+
+function App() {
+  const inputChange = (event) => {
+    const todo = event.target.value;
+  };
+  const onClick = () => {};
+  return (
+    <div>
+      <input placeholder="할일을 입력하세요" onChange={inputChange} />
+      <button onClick={onClick}>add</button>
+      <ul></ul>
+    </div>
+  );
+}
+
+export default App;
