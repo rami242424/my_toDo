@@ -1,10 +1,14 @@
 // 입력창과 state 연결: 타이핑한 글자가 state에 들어가게 해요.
 // 확인 방법: console.log로 찍어봤을 때 글자가 찍히면 성공이에요.
 
+import { useState } from "react";
+
 function App() {
-  const inputChange = (event) => {
-    const todo = event.target.value;
-  };
+  const [todos, setTodos] = useState("");
+  function inputChange(event) {
+    setTodos(event.target.value);
+    console.log(todos);
+  }
   const onClick = () => {};
   return (
     <div>
