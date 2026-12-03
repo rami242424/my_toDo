@@ -5,9 +5,9 @@ import { useState } from "react";
 
 function App() {
   const [todos, setTodos] = useState("");
+  console.log(todos);
   function inputChange(event) {
     setTodos(event.target.value);
-    console.log(todos);
   }
   const onClick = () => {};
   return (
