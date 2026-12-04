@@ -4,10 +4,10 @@
 import { useState } from "react";
 
 function App() {
-  const [todos, setTodos] = useState("");
-  console.log(todos);
+  const [text, setText] = useState("");
+  console.log(text);
   function inputChange(event) {
-    setTodos(event.target.value);
+    setText(event.target.value);
   }
   const onClick = () => {};
   return (
