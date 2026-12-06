@@ -6,18 +6,22 @@ import { isValidElement, useState } from "react";
 function App() {
   const [text, setText] = useState("");
   const [todos, setTodos] = useState([]);
-  console.log(text);
+  //console.log(text);
   function inputChange(event) {
     setText(event.target.value);
   }
   const onClick = () => {
-    console.log(text);
+    setText(text);
   };
   return (
     <div>
       <input placeholder="할일을 입력하세요" onChange={inputChange} />
       <button onClick={onClick}>add</button>
-      <ul></ul>
+      <ul>
+        {todos.map((todo) => (
+          <li>{todo}</li>
+        ))}
+      </ul>
     </div>
   );
 }
