@@ -3,7 +3,6 @@ import { useState } from "react";
 function App() {
   const [text, setText] = useState("");
   const [todos, setTodos] = useState([]);
-  //console.log(text);
   function inputChange(event) {
     setText(event.target.value);
   }
