@@ -3,16 +3,23 @@ import { useState } from "react";
 function App() {
   const [text, setText] = useState("");
   const [todos, setTodos] = useState([]);
+
   function inputChange(event) {
     setText(event.target.value);
   }
   const onClick = () => {
-    setText(...todos, text);
-    setTodos(...todos, todos);
+    const newTodos = [...todos, text];
+    setTodos(newTodos);
+    setText("");
   };
+
   return (
     <div>
-      <input placeholder="할일을 입력하세요" onChange={inputChange} />
+      <input
+        placeholder="할일을 입력하세요"
+        onChange={inputChange}
+        value={text}
+      />
       <button onClick={onClick}>add</button>
       <ul>
         {todos.map((todo, index) => (
