@@ -12,7 +12,7 @@ function App() {
     if (text.trim() === "") return;
     const newTodos = [...todos, text.trim()];
     setTodos(newTodos);
-    localStorage.setItem(text, newTodos);
+
     setText("");
   };
 
