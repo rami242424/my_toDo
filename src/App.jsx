@@ -13,13 +13,14 @@ function App() {
     const newTodos = [...todos, text.trim()];
     setTodos(newTodos);
     setText("");
+    localStorage("todos", JSON.stringify(newTodos));
   };
 
   return (
     <>
       <form onSubmit={handleSubmit}>
         <input
-          placeholder="할일을 입력하세요"
+          placeholder="할일을 입력하세요."
           onChange={inputChange}
           value={text}
         />
